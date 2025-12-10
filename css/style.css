@@ -263,7 +263,7 @@ nav ul li a:hover {
 }
 
 .hero-image img {
-  max-width: 100%;
+  max-width:250%;
   display: block;
 }
 
@@ -709,44 +709,7 @@ background: white;
 color: #7a4aff;
   border: none;
   }
-  /*testimonial section*/
-.testimonialsection{
-text-align: center;
-padding: 50px;
-}
-.testimonial-container{
-max-width: 1000px;
-margin: auto;
-position: relative;
-overflow: hidden;
-}
-.testimonial-wrapper {
-  display: flex;
-  transition: transform 0.6s ease;
-  width: 100%; /* لازم عشان عندك 2 سلايد */
-
-.testimonial-wrapper {
-  display: flex;
-  flex-wrap: wrap; /* يسمح بالكروت الجديدة بالذهاب لسطر جديد */
-  gap: 20px;       /* مسافة بين الكروت */
-  justify-content: center; /* ترتيب الكروت في المنتصف */
-}
-.testimonial {
-  flex: 0 0 45%; /* كل كارد تقريباً نصف السطر */
-  margin: 10px;
-}
-
-.testimonial {
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-  padding: 20px;
-  margin: 10px;
-  flex: 0 0 calc(50% - 20px); /* ← كان فيها خطأ */
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
+  
 
 /* top section */
 .top-section {
@@ -835,4 +798,314 @@ overflow: hidden;
   background: var(--secondary-color);
 }
 
+/* ===== Testimonial Section ===== */
+.testimonialsection {
+  text-align: center;
+  padding: 50px;
 }
+
+.testimonial-container {
+  max-width: 1000px;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonial-wrapper {
+  display: flex;
+  flex-wrap: wrap; /* يسمح بالسطر الثاني */
+  gap: 20px;       /* المسافة بين الكروت */
+  justify-content: center; /* ترتيب الكروت في المنتصف */
+}
+
+.testimonial {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  flex: 0 0 calc(50% - 20px); /* كل كارد ياخد نص السطر تقريبًا */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 10px 0; /* مسافة رأسية بين الصفوف */
+}
+
+/* top section */
+.top-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 15px;
+}
+
+.image {
+  flex-shrink: 0;
+}
+
+.image img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.info {
+  margin-right: 15px;
+  text-align: right;
+  flex-grow: 1;
+  position: relative;
+}
+
+.info h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.info .position {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+.stars {
+  color: var(--secondary-color);
+  font-size: 16px;
+}
+
+.quote-icon1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 2.5rem;
+  color: var(--secondary-color);
+  transform: scaleX(-1);
+}
+
+.bottom-text {
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* dots */
+.dots {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: #ddd;
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: var(--secondary-color);
+}
+
+
+
+/* يخلي كل النص في النص */
+
+.course-card .content {
+    text-align: center;      
+    display: flex;
+    flex-direction: column;
+    align-items: center;     /* يخلي العناصر في نص الكارد أفقيًا */
+    justify-content: center; /* يخلي العناصر في نص الكارد عموديًا لو حابه */
+}
+
+.course-card .commonbtn {
+    margin-top: 15px;
+    display: inline-block;
+}
+
+البحث
+.filters {
+  display: flex;
+  gap: 15px;
+  padding: 20px 30px;
+  flex-wrap: wrap; /* عشان يتجمع كويس لو الشاشة صغيرة */
+}
+
+.filters input[type="text"],
+.filters select {
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  min-width: 350px; /* عرض أكبر */
+  font-size: 16px;
+  transition: all 0.3s ease;
+  outline: none;
+  background-color: #f9f9f9;
+}
+
+.filters input[type="text"]:focus,
+.filters select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+  background-color: #fff;
+}
+
+coorse 
+
+/* تحسين الخطوط والألوان */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.8; /* زيادة المسافة بين السطور */
+  background: #f9f9f9;
+}
+
+
+
+header a, footer a {
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header a:hover, footer a:hover {
+  color: #f39c12;
+}
+
+.course-header h1 {
+  font-family: 'Cairo', sans-serif;
+  color: #2c3e50;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.course-header p {
+  color: #555;
+  line-height: 1.9;
+}
+
+nav.course-nav a {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+section h2 {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 18px;
+}
+
+.lessons li, .video-item span, .reviews .review {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.8;
+}
+
+.pdf-download a img {
+  border: 2px solid #f39c12;
+  padding: 5px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.pdf-download a img:hover {
+  transform: scale(1.05);
+}
+
+/* ألوان إضافية */
+.course-header {
+  background: linear-gradient(120deg, #ffffff, #fdf6e3);
+}
+
+nav.course-nav a.active {
+  background: #e67e22;
+}
+
+nav.course-nav a:hover {
+  background: #f39c12;
+  color: #fff;
+}
+
+.video-item {
+  background: #fafafa;
+}
+
+.video-item:hover {
+  background: #f39c12;
+  color: #fff;
+}
+
+/* تحسين المسافات */
+.container {
+  padding: 25px;
+}
+
+section {
+  padding: 25px;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px 0;
+    font-family: 'Cairo', sans-serif;
+    margin-top: 50px;
+}
+
+footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+footer .social-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer .social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+footer .social-item:hover {
+    color: #3498db;
+}
+
+footer .social-item i {
+    font-size: 1.5rem;
+}
+
+footer .copyright {
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+    border-top: 1px solid #34495e;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    footer .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    footer .social-links {
+        justify-content: center;
+    }
+}
+
+

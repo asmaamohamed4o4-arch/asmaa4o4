@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تصميم واجهات المستخدم UX - منصة إبداعك</title>
+  <!-- CSS LINK المطلوب -->
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px
+    }
+
+    .course-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      align-items: center;
+      margin-bottom: 20px
+    }
+
+    .course-header img {
+      width: 200px;
+      height: auto;
+      border-radius: 10px
+    }
+
+    .course-header .info {
+      flex: 1
+    }
+
+    .course-header h1 {
+      margin-bottom: 10px;
+      font-size: 24px
+    }
+
+    .course-header .rating {
+      color: #f39c12;
+      margin-bottom: 10px
+    }
+
+    nav.course-nav {
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      display: flex;
+      gap: 10px;
+      overflow-x: auto
+    }
+
+    nav.course-nav a {
+      padding: 10px 15px;
+      background: #eee;
+      border-radius: 6px;
+      color: #333;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: .3s
+    }
+
+    nav.course-nav a.active,
+    nav.course-nav a:hover {
+      background: #f39c12;
+      color: #fff
+    }
+
+    section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px
+    }
+
+    section h2 {
+      margin-bottom: 15px
+    }
+
+    .lessons ul {
+      list-style: none
+    }
+
+    .lessons li {
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd
+    }
+
+    .video iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+      border-radius: 10px;
+      margin-bottom: 20px
+    }
+
+    .pdf-download a {
+      display: inline-block;
+      background: #f39c12;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: .3s
+    }
+
+    .pdf-download a:hover {
+      background: #e67e22
+    }
+
+    .reviews .review {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0
+    }
+
+    .reviews .review:last-child {
+      border-bottom: none
+    }
+
+    .video-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px
+    }
+
+    .video-item {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: #f0f0f0;
+      padding: 10px;
+      border-radius: 6px;
+      transition: .3s
+    }
+
+    .video-item:hover {
+      background: #f39c12;
+      color: #fff
+    }
+
+    .video-item img {
+      width: 120px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 6px
+    }
+
+    @media(max-width:768px) {
+      .course-header {
+        flex-direction: column;
+        align-items: flex-start
+      }
+
+      .course-header img {
+        width: 100%
+      }
+
+      .video iframe {
+        height: 300px
+      }
+
+      .video-item img {
+        width: 90px;
+        height: 60px
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- header -->
+  <header id="mainHeader">
+    <div class="container">
+      <div class="logo">
+        <img src="images/logo.png" alt="Logo">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="courses.html">الدورات</a></li>
+          <li><a href="course.html">الكورسات</a></li>
+          <li><a href="AccountPage.html">حسابي</a></li>
+          <li><a href="conect.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="course-header">
+      <img src="images/uiux.jpeg" alt="تصميم واجهات المستخدم UX">
+      <div class="info">
+        <h1>تصميم واجهات المستخدم UX</h1>
+        <div class="rating"><i class="fas fa-star"></i> 4.8 (312 تقييم)</div>
+        <p>تعلم أساسيات تصميم تجربة المستخدم (UX)، فهم احتياجات المستخدم، تصميم واجهات سهلة الاستخدام، وتحسين تجربة التفاعل مع التطبيقات والمواقع.</p>
+      </div>
+    </div>
+
+    <nav class="course-nav">
+      <a href="#description" class="active">وصف الكورس</a>
+      <a href="#learn">ماذا ستتعلم</a>
+      <a href="#lessons">محتوى الدروس</a>
+      <a href="#videos">فيديوهات الكورس</a>
+      <a href="#pdf">تحميل PDF</a>
+      <a href="#reviews">التقييمات</a>
+    </nav>
+
+    <section id="description">
+      <h2>وصف الكورس</h2>
+      <p>هذا الكورس يقدّم مقدمة شاملة لتصميم تجربة المستخدم UX. ستتعلم كيفية دراسة احتياجات المستخدم، تصميم واجهات جذابة وسهلة الاستخدام، إنشاء نماذج أولية، واختبار تجربة المستخدم بشكل عملي. مناسب للمبتدئين الذين يرغبون في دخول مجال تصميم التطبيقات والمواقع بشكل احترافي.</p>
+    </section>
+
+    <section id="learn">
+      <h2>ماذا ستتعلم</h2>
+      <ul>
+        <li>فهم أساسيات تجربة المستخدم UX</li>
+        <li>تصميم واجهات جذابة وسهلة الاستخدام</li>
+        <li>إنشاء نماذج أولية (Wireframes & Prototypes)</li>
+        <li>تحليل سلوك المستخدم وتحسين التفاعل</li>
+        <li>اختبار وتجربة واجهات المستخدم</li>
+        <li>استخدام أدوات التصميم الاحترافية مثل Figma وAdobe XD</li>
+        <li>تطبيق مشاريع عملية لتحسين مهارات UX</li>
+      </ul>
+    </section>
+
+    <section id="lessons" class="lessons">
+      <h2>محتوى الدروس</h2>
+      <ul>
+        <li>1- مقدمة عن UX وأهميته - 10 دقائق</li>
+        <li>2- مبادئ تصميم واجهات المستخدم - 15 دقيقة</li>
+        <li>3- تصميم Wireframes ونماذج أولية - 20 دقيقة</li>
+        <li>4- دراسة سلوك المستخدم وتحليل البيانات - 25 دقيقة</li>
+        <li>5- أدوات التصميم UX (Figma و Adobe XD) - 18 دقيقة</li>
+        <li>6- مشروع عملي أول لتصميم واجهة - 30 دقيقة</li>
+      </ul>
+    </section>
+
+    <section id="pdf" class="pdf-download">
+      <h2>تحميل محتوى PDF</h2>
+      <p>يمكنك تحميل جميع محتويات الكورس في ملف PDF يشمل الدروس، الأمثلة، والمشاريع العملية لتتمكن من المراجعة والتطبيق خارج المنصة.</p>
+      <a href="https://example.com/ux_course.pdf" target="_blank">
+        <img src="images/ux_pdf.jpeg" alt="تحميل PDF" style="width:100px; height:auto; cursor:pointer;">
+      </a>
+    </section>
+
+    <section id="videos" class="video">
+      <h2>فيديوهات الكورس</h2>
+      <div class="video-player"
+        style="background:url('images/Morphing.gif') center/cover no-repeat; height:500px; border-radius:10px;">
+        <iframe id="mainVideo" src="" frameborder="0" allowfullscreen
+          style="width:100%; height:100%; display:none;"></iframe>
+      </div>
+
+      <div class="video-list">
+        <div class="video-item" data-video="https://www.youtube.com/embed/1UXabc123">
+          <img src="https://img.youtube.com/vi/1UXabc123/0.jpg" alt="مقدمة UX">
+          <span>مقدمة عن تجربة المستخدم</span>
+        </div>
+
+        <div class="video-item" data-video="https://www.youtube.com/embed/2UXabc123">
+          <img src="https://img.youtube.com/vi/2UXabc123/0.jpg" alt="تصميم Wireframes">
+          <span>تصميم Wireframes ونماذج أولية</span>
+        </div>
+
+        <div class="video-item" data-video="https://www.youtube.com/embed/3UXabc123">
+          <img src="https://img.youtube.com/vi/3UXabc123/0.jpg" alt="تحليل سلوك المستخدم">
+          <span>تحليل سلوك المستخدم</span>
+        </div>
+
+        <div class="video-item" data-video="https://www.youtube.com/embed/4UXabc123">
+          <img src="https://img.youtube.com/vi/4UXabc123/0.jpg" alt="مشروع عملي UX">
+          <span>المشروع العملي الأول</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+      <h2>تقييمات الكورس</h2>
+    </section>
+
+    <!-- slide 1 -->
+    <div class="testimonial">
+      <div class="top-section">
+        <div class="image">
+          <img src="images/boy1.jpeg">
+        </div>
+        <div class="info">
+          <h3>حسن علي</h3>
+          <p class="position">مصمم واجهات المستخدم</p>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #333;">5.0</span>
+          </div>
+          <div class="quote-icon1">
+            <i class="fas fa-quote-right"></i>
+          </div>
+          <p class="bottom-text">
+            استفدت كثيرًا من الكورس في تصميم واجهات سهلة الاستخدام ومريحة للمستخدم.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- slide 2 -->
+    <div class="testimonial">
+      <div class="top-section">
+        <div class="image">
+          <img src="images/user2.png">
+        </div>
+        <div class="info">
+          <h3>سارة محمد</h3>
+          <p class="position">UX/UI مصممة</p>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #333;">5.0</span>
+          </div>
+          <div class="quote-icon1">
+            <i class="fas fa-quote-right"></i>
+          </div>
+          <p class="bottom-text">
+            المحتوى العملي ساعدني على تحسين مهاراتي في تصميم واجهات المستخدم وتجربة المستخدم بشكل كبير.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="#" class="social-item">
+          <i class="fab fa-telegram"></i>
+          <span>TelegramUser</span>
+        </a>
+        <a href="#" class="social-item">
+          <i class="fab fa-facebook"></i>
+          <span>FacebookUser</span>
+        </a>
+        <a href="#" class="social-item">
+          <i class="fab fa-instagram"></i>
+          <span>InstagramUser</span>
+        </a>
+        <a href="#" class="social-item">
+          <i class="fab fa-whatsapp"></i>
+          <span>WhatsAppUser</span>
+        </a>
+      </div>
+      <div class="copyright">
+        &copy; 2025 جميع الحقوق محفوظة.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // تنقل بين الأقسام
+    const navLinks = document.querySelectorAll('nav.course-nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        navLinks.forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+        const target = document.querySelector(this.getAttribute('href'));
+        target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // تغيير الفيديو عند الضغط على عنصر من قائمة الفيديوهات
+    const videoItems = document.querySelectorAll('.video-item');
+    const mainVideo = document.getElementById('mainVideo');
+
+    videoItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const src = item.getAttribute('data-video');
+        mainVideo.src = src;
+        mainVideo.style.display = 'block';
+        mainVideo.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+
+</html>

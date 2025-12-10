@@ -1,0 +1,213 @@
+/* ===== خلفية عامة للصفحة ===== */
+body {
+  background: url('images/background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+  color: #fff; /* نصوص عامة باللون الأبيض */
+}
+
+/* ===== الحاوية الرئيسية ===== */
+.page-container {
+  margin-top:50px;
+  padding: 30px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* ===== كارت البروفايل شفاف ===== */
+.profile-card1 {
+  width: 320px;
+  background: rgba(255, 255, 255, 0.2); /* شفافية */
+  border-radius: 20px;
+  padding: 30px 15px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  backdrop-filter: blur(10px); /* ضبابية خلف الكارت */
+  transition: 0.3s;
+
+  position: relative;  /* مهم لتحريك الكارت */
+  top: -80px;          /* رفع الكارت للأعلى */
+}
+
+
+.profile-card1:hover {
+  transform: translateY(-5px);
+}
+
+/* صورة البروفايل */
+.profile-card1 img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* اسم المستخدم */
+.profile-card1 h4 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+/* وصف المستخدم */
+.profile-card1 p {
+  font-size: 17px;
+  font-weight: 500;
+  color: #f0f0f0;
+}
+
+/* ===== كارت بيانات المستخدم شفاف ===== */
+.profile-card2 {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 35px;
+  width: 520px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.profile-card2:hover {
+  transform: translateY(-5px);
+}
+
+.profile-card2 p {
+  font-size: 17px;
+  font-weight: bold;
+  color: #fff;
+  margin: 12px 0 6px;
+}
+
+/* ===== الجدول ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+table th,
+table td {
+  padding: 14px 10px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+
+table th {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== المدخلات ===== */
+.form-control {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.1);
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  border-color: #ffffff;
+  background: rgba(255,255,255,0.2);
+  box-shadow: 0 0 6px rgba(255,255,255,0.4);
+  outline: none;
+}
+
+/* ===== العناوين ===== */
+.form-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+/* ===== الأزرار ===== */
+.btn-blue {
+  padding: 12px 28px;
+  background: #4b9cff;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  background: #2f7ed8;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: rgba(0,0,0,0.6);
+  padding: 40px 20px;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 60px;
+  border-top: 4px solid #4b9cff;
+}
+
+.footer h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.footer a {
+  display: block;
+  color: #ccc;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+.profile-card-content1 {
+    text-align: center;      /* توسيط النصوص */
+    margin-bottom: 20px;     /* مسافة تحت قبل أي عنصر تاني */
+    position: relative;      /* لتحريك العناصر لأعلى */
+    top: -90px;              /* رفع كل المحتوى لأعلى */
+}
+
+.profile-card-content1 img {
+    width: 80px;             /* تصغير الصورة */
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;      /* دايرة */
+    display: block;
+    margin: 0 auto 10px;     /* توسيط الصورة ومسافة تحتها */
+}
+
+.profile-card-content1 h4 {
+    font-size: 25px;         /* تصغير النص */
+    font-weight: bold;
+    margin: 5px 0;
+    color: #fcfcfc;
+}
+
+.profile-card-content1 p {
+    font-size: 19px;         /* تصغير النص */
+    margin: 2px 0;
+    color: #fff;
+}

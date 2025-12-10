@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا - منصة إبداعك</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+
+    /* الصورة التعريفية */
+    .hero-image {
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 30px;
+    }
+
+    .hero-image img {
+      width: 100%;
+      display: block;
+      border-radius: 10px;
+    }
+
+    /* معلومات عن الموقع */
+    .about {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .about h2 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    /* فيديو قصير */
+    .video-section {
+      margin-bottom: 30px;
+    }
+
+    .video-section iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    /* وسائل التواصل الاجتماعي */
+    .social-media {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .social-media a {
+      text-decoration: none;
+      font-size: 24px;
+      color: #fff;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+
+    .social-media a.facebook { background: #3b5998; }
+    .social-media a.instagram { background: #e4405f; }
+    .social-media a.whatsapp { background: #25d366; }
+    .social-media a.gmail { background: #d44638; }
+
+    .social-media a:hover {
+      transform: scale(1.1);
+    }
+
+    /* نموذج التواصل */
+    .contact-form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      margin-bottom: 50px;
+    }
+
+    .contact-form h2 {
+      margin-bottom: 15px;
+      color: #2c3e50;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    .contact-form button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      background: #2c3e50;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #34495e;
+    }
+
+  </style>
+</head>
+<body>
+  <!-- header -->
+  <header id="mainHeader">
+    <div class="container">
+      <div class="logo">
+        <img src="images/logo.png" alt="Logo">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="courses.html">الدورات</a></li>
+          <li><a href="course.html">الكورسات</a></li>
+          <li><a href="AccountPage.html">حسابي</a></li>
+          <li><a href="conect.html">تواصل معنا</a></li>
+        </ul>
+        <div class="auth-buttons">
+          <a href="LoginPage.html" class="commonbtn">تسجيل الدخول</a>
+          <a href="SignUpPage.html" class="commonbtn">إنشاء حساب</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="container">
+
+    <!-- الصورة التعريفية -->
+  <div class="hero-image">
+  <img src="images/about2.png" alt="منصة إبداعك التعليمية">
+</div>
+
+    <!-- معلومات عن الموقع -->
+    <div class="about">
+      <h2>عن منصة إبداعك</h2>
+      <p>منصة إبداعك هي منصة تعليمية تقدم كورسات مختلفة لتطوير مهاراتك في مجالات متنوعة. هدفنا هو تقديم محتوى تعليمي مميز يساعد الطلاب على التعلم بطرق سهلة وممتعة.</p>
+      <p>يمكنك الوصول إلى كل الكورسات والمواد التعليمية الخاصة بنا من خلال الموقع، ومتابعتنا على وسائل التواصل الاجتماعي لمعرفة كل جديد.</p>
+    </div>
+
+    <!-- فيديو قصير -->
+    <div class="video-section">
+  <video width="100%" controls>
+    <source src="videos/myvideo.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو.
+  </video>
+</div>
+
+
+    <!-- وسائل التواصل الاجتماعي -->
+    <div class="social-media">
+      <a href="https://www.facebook.com" class="facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com" class="instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/رقم_واتساب" class="whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="mailto:example@gmail.com" class="gmail"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <!-- نموذج التواصل -->
+    <div class="contact-form">
+      <h2>أرسل لنا رسالة</h2>
+      <form action="mailto:example@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="الاسم" required>
+        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+        <textarea name="message" placeholder="اكتب رسالتك هنا" rows="6" required></textarea>
+        <button type="submit">إرسال الرسالة</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
+

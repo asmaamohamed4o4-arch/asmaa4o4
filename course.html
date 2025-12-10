@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كل الدورات</title>
+
+  <!-- CSS LINK المطلوب -->
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif
+    }
+
+    .filters {
+      display: flex;
+      gap: 20px;
+      padding: 20px 30px
+    }
+
+    select,
+    input[type="text"] {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      min-width: 180px
+    }
+
+    h1,
+    h2 {
+      padding: 0 30px;
+      margin-top: 10px
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 30px 30px
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      width: 300px;
+      transition: .3s;
+      cursor: default;
+    }
+
+    .card:hover {
+      transform: scale(1.04)
+    }
+
+    .card img {
+      width: 100%;
+      display: block
+    }
+
+    .card-title {
+      padding: 15px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .tag {
+      background: #eee;
+      padding: 8px 15px;
+      text-align: center;
+      font-size: 14px
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px
+    }
+
+    .commonbtn {
+      display: inline-block;
+      padding: 8px 12px;
+      background: #007BFF;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- header -->
+  <header id="mainHeader">
+    <div class="container">
+      <div class="logo">
+        <img src="images/logo.png" alt="Logo">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="courses.html">الدورات</a></li>
+          <li><a href="course.html">الكورسات</a></li>
+          <li><a href="AccountPage.html">حسابي</a></li>
+          <li><a href="conect.html">اتصل بنا</a></li>
+        </ul>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- filters -->
+  <h1>كل الدورات</h1>
+  <div class="filters">
+    <input type="text" placeholder="ابحث عن دورات، تخصصات، أو مهارات تكنولوجية">
+
+    <select>
+      <option>اختر المجال</option>
+      <option>برمجة</option>
+      <option>ذكاء اصطناعي</option>
+      <option>أمن سيبراني</option>
+      <option>تحليل بيانات</option>
+      <option>VR / AR</option>
+      <option>Blockchain</option>
+      <option>تصميم</option>
+      <option>روبوتات</option>
+    </select>
+
+    <select>
+      <option>اختر المستوى</option>
+      <option>مبتدئ</option>
+      <option>متوسط</option>
+      <option>متقدم</option>
+    </select>
+  </div>
+
+  <!-- BEGINNER COURSES -->
+  <h2>كورسات تقنية للمبتدئين</h2>
+  <div class="cards">
+    <div class="card" data-level="مبتدئ" data-link="python-course.html">
+      <img src="images/paython .jpeg">
+      <div class="tag">برمجة</div>
+      <div class="card-title">أساسيات البرمجة باستخدام بايثون</div>
+      <a class="commonbtn" href="paython.html">عرض الدورة</a>
+
+
+    </div>
+    <div class="card" data-level="مبتدئ" data-link="html-css-course.html">
+      <img src="images/web.jpeg">
+      <div class="tag">برمجة</div>
+      <div class="card-title">تصميم مواقع HTML & CSS</div>
+      <a class="commonbtn" href="web.html">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="مبتدئ" data-link="ai-intro.html">
+      <img src="images/AI.jpeg">
+      <div class="tag">ذكاء اصطناعي</div>
+      <div class="card-title">مقدمة في الذكاء الاصطناعي</div>
+        <a class="commonbtn" href="ai.html">عرض الدورة</a>
+      
+    </div>
+    <div class="card" data-level="مبتدئ" data-link="excel-course.html">
+      <img src="images/data.jpEg">
+      <div class="tag">تحليل بيانات</div>
+      <div class="card-title">تحليل البيانات باستخدام Excel</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="مبتدئ" data-link="cyber-security.html">
+      <img src="images/cyber.jpeg">
+      <div class="tag">أمن سيبراني</div>
+      <div class="card-title">أساسيات الأمن السيبراني</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+
+  </div>
+
+  <!-- ADVANCED COURSES -->
+  <h2>كورسات متقدمة</h2>
+  <div class="cards">
+    <div class="card" data-level="متقدم" data-link="react-course.html">
+      <img src="images/react.jpeg">
+      <div class="tag">برمجة</div>
+      <div class="card-title">تعلم React.js من الصفر</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="متوسط" data-link="flutter-course.html">
+      <img src="images/flutter.jpeg">
+      <div class="tag">برمجة</div>
+      <div class="card-title">تطوير تطبيقات Flutter</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="متقدم" data-link="ml-course.html">
+      <img src="images/ml.jpeg">
+      <div class="tag">ذكاء اصطناعي</div>
+      <div class="card-title">أساسيات تعلم الآلة</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="متقدم" data-link="devops-course.html">
+      <img src="images/devops.jpeg">
+      <div class="tag">DevOps</div>
+      <div class="card-title">مدخل إلى DevOps و CI/CD</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="متوسط" data-link="uiux-course.html">
+      <img src="images/uiux.jpeg">
+      <div class="tag">تصميم</div>
+      <div class="card-title">تصميم واجهات المستخدم UX</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+  </div>
+
+  <!-- NEW SECTIONS -->
+  <h2>تخصصات تكنولوجية جديدة 🔥</h2>
+  <div class="cards">
+    <div class="card" data-level="متوسط" data-link="vr-ar-course.html">
+      <img src="images/vr.jpeg">
+      <div class="tag">VR / AR</div>
+      <div class="card-title">الواقع الافتراضي والواقع المعزز</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="متقدم" data-link="blockchain-course.html">
+      <img src="images/blockchain.jpeg">
+      <div class="tag">Blockchain</div>
+      <div class="card-title">أساسيات البلوكشين والعملات الرقمية</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="مبتدئ" data-link="chatgpt-course.html">
+      <img src="images/chatgpt.jpeg">
+      <div class="tag">ذكاء اصطناعي</div>
+      <div class="card-title">استخدام ChatGPT في التعليم</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="متوسط" data-link="robotics-course.html">
+      <img src="images/robotics.jpeg">
+      <div class="tag">روبوتات</div>
+      <div class="card-title">مقدمة في هندسة الروبوتات</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+    <div class="card" data-level="متقدم" data-link="software-course.html">
+      <img src="images/software.jpeg">
+      <div class="tag">برمجة</div>
+      <div class="card-title">مبادئ هندسة البرمجيات</div>
+      <a class="commonbtn">عرض الدورة</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="#" class="social-item">
+          <i class="fab fa-telegram"></i>
+          <span>TelegramUser</span>
+        </a>
+        <a href="#" class="social-item">
+          <i class="fab fa-facebook"></i>
+          <span>FacebookUser</span>
+        </a>
+        <a href="#" class="social-item">
+          <i class="fab fa-instagram"></i>
+          <span>InstagramUser</span>
+        </a>
+        <a href="#" class="social-item">
+          <i class="fab fa-whatsapp"></i>
+          <span>WhatsAppUser</span>
+        </a>
+      </div>
+      <div class="copyright">
+        &copy; 2025 جميع الحقوق محفوظة.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.querySelector("input[type='text']");
+    const cards = document.querySelectorAll(".card");
+    const categorySelect = document.querySelectorAll("select")[0];
+    const levelSelect = document.querySelectorAll("select")[1];
+
+    function updateFilters() {
+      let searchValue = searchInput.value.toLowerCase();
+      let selectedCategory = categorySelect.value.toLowerCase();
+      let selectedLevel = levelSelect.value.toLowerCase();
+
+      cards.forEach(card => {
+        let title = card.querySelector(".card-title").innerText.toLowerCase();
+        let tag = card.querySelector(".tag").innerText.toLowerCase();
+        let level = card.getAttribute("data-level").toLowerCase();
+
+        let matchesSearch = title.includes(searchValue);
+        let matchesCategory = (selectedCategory === "اختر المجال".toLowerCase()) || tag.includes(selectedCategory);
+        let matchesLevel = (selectedLevel === "اختر المستوى".toLowerCase()) || level.includes(selectedLevel);
+
+        card.style.display = (matchesSearch && matchesCategory && matchesLevel) ? "block" : "none";
+      });
+    }
+
+    searchInput.addEventListener("keyup", updateFilters);
+    categorySelect.addEventListener("change", updateFilters);
+    levelSelect.addEventListener("change", updateFilters);
+
+    // ⭐ تفعيل زرار كل كارت
+    cards.forEach(card => {
+      const btn = card.querySelector(".commonbtn");
+      btn.addEventListener("click", () => {
+        const link = card.getAttribute("data-link");
+        if (link) window.location.href = link;
+      });
+    });
+  </script>
+
+</body>
+
+</html>

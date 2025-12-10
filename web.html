@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تصميم مواقع الويب باستخدام HTML و CSS - منصة إبداعك</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px
+    }
+
+    .course-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      align-items: center;
+      margin-bottom: 20px
+    }
+
+    .course-header img {
+      width: 200px;
+      height: auto;
+      border-radius: 10px
+    }
+
+    .course-header .info {
+      flex: 1
+    }
+
+    .course-header h1 {
+      margin-bottom: 10px;
+      font-size: 24px
+    }
+
+    .course-header .rating {
+      color: #f39c12;
+      margin-bottom: 10px
+    }
+
+    nav.course-nav {
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      display: flex;
+      gap: 10px;
+      overflow-x: auto
+    }
+
+    nav.course-nav a {
+      padding: 10px 15px;
+      background: #eee;
+      border-radius: 6px;
+      color: #333;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: .3s
+    }
+
+    nav.course-nav a.active,
+    nav.course-nav a:hover {
+      background: #f39c12;
+      color: #fff
+    }
+
+    section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px
+    }
+
+    section h2 {
+      margin-bottom: 15px
+    }
+
+    .lessons ul {
+      list-style: none
+    }
+
+    .lessons li {
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd
+    }
+
+    .video iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+      border-radius: 10px;
+      margin-bottom: 20px
+    }
+
+    .pdf-download a {
+      display: inline-block;
+      background: #f39c12;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: .3s
+    }
+
+    .pdf-download a:hover {
+      background: #e67e22
+    }
+
+    .reviews .review {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0
+    }
+
+    .reviews .review:last-child {
+      border-bottom: none
+    }
+
+    .video-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px
+    }
+
+    .video-item {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: #f0f0f0;
+      padding: 10px;
+      border-radius: 6px;
+      transition: .3s
+    }
+
+    .video-item:hover {
+      background: #f39c12;
+      color: #fff
+    }
+
+    .video-item img {
+      width: 120px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 6px
+    }
+
+    @media(max-width:768px) {
+      .course-header {
+        flex-direction: column;
+        align-items: flex-start
+      }
+
+      .course-header img {
+        width: 100%
+      }
+
+      .video iframe {
+        height: 300px
+      }
+
+      .video-item img {
+        width: 90px;
+        height: 60px
+      }
+    }
+
+    /* Testimonials على اليمين */
+    .testimonial .top-section {
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: flex-start;
+      gap: 20px
+    }
+
+    .testimonial .image img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #4CAF50
+    }
+
+    .testimonial .info {
+      text-align: right;
+      direction: rtl;
+      flex: 1
+    }
+
+    .testimonial h3,
+    .testimonial .position,
+    .testimonial .bottom-text {
+      text-align: right
+    }
+
+    .stars {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 3px;
+      margin-bottom: 10px
+    }
+
+    .stars i {
+      color: #FFD700
+    }
+
+    .quote-icon1 {
+      text-align: right;
+      font-size: 1.5rem;
+      color: #4CAF50;
+      margin-bottom: 10px
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- header -->
+  <header id="mainHeader">
+    <div class="container">
+      <div class="logo">
+        <img src="images/logo.png" alt="Logo">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="courses.html">الدورات</a></li>
+          <li><a href="course.html">الكورسات</a></li>
+          <li><a href="AccountPage.html">حسابي</a></li>
+          <li><a href="conect.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="course-header">
+      <img src="images/web.jpeg" alt="تصميم مواقع الويب باستخدام HTML و CSS">
+      <div class="info">
+        <h1>تصميم مواقع الويب باستخدام HTML و CSS</h1>
+        <div class="rating"><i class="fas fa-star"></i> 4.7 (421 تقييم)</div>
+        <p>تعلم كيفية تصميم صفحات ويب احترافية باستخدام HTML و CSS، من هيكلة المحتوى، تصميم القوائم، الجداول، النماذج،
+          والألوان، وصولاً إلى تصميم واجهات جذابة ومتجاوبة للمواقع.</p>
+      </div>
+    </div>
+
+    <nav class="course-nav">
+      <a href="#description" class="active">وصف الكورس</a>
+      <a href="#learn">ماذا ستتعلم</a>
+      <a href="#lessons">محتوى الدروس</a>
+      <a href="#videos">فيديوهات الكورس</a>
+      <a href="#playlist">قائمة التشغيل</a>
+      <a href="#pdf">تحميل PDF</a>
+      <a href="#reviews">التقييمات</a>
+    </nav>
+
+    <section id="description">
+      <h2>وصف الكورس</h2>
+      <p>هذا الكورس يقدم لك تعلم شامل لتصميم مواقع الويب من الصفر باستخدام HTML و CSS. ستتعلم هيكلة الصفحات، إضافة
+        الصور، القوائم، الجداول، النماذج، التحكم بالألوان والخطوط، وتصميم صفحات متجاوبة تعمل على جميع الأجهزة. مناسب
+        للمبتدئين بدون خبرة سابقة، مع أمثلة عملية وتمارين تطبيقية.</p>
+    </section>
+
+    <section id="learn">
+      <h2>ماذا ستتعلم</h2>
+      <ul>
+        <li>إنشاء صفحات ويب باستخدام HTML</li>
+        <li>تنسيق وتصميم العناصر باستخدام CSS</li>
+        <li>تصميم قوائم وجداول ونماذج تفاعلية</li>
+        <li>استخدام الألوان والخطوط بشكل احترافي</li>
+        <li>تصميم واجهات متجاوبة responsive</li>
+        <li>دمج الصور والوسائط في المواقع</li>
+        <li>تطبيق مشاريع عملية لتثبيت المفاهيم</li>
+      </ul>
+    </section>
+
+    <section id="lessons" class="lessons">
+      <h2>محتوى الدروس</h2>
+      <ul>
+        <li>1- مقدمة عن HTML و CSS - 10 دقائق</li>
+        <li>2- هيكلة صفحات الويب الأساسية - 15 دقيقة</li>
+        <li>3- تنسيق النصوص والخطوط والألوان - 20 دقيقة</li>
+        <li>4- الجداول والقوائم والنماذج - 25 دقيقة</li>
+        <li>5- استخدام الصور والروابط - 15 دقيقة</li>
+        <li>6- تصميم صفحة ويب متجاوبة - 30 دقيقة</li>
+      </ul>
+    </section>
+
+    <section id="pdf" class="pdf-download">
+      <h2>تحميل محتوى PDF</h2>
+      <p>يمكنك تحميل جميع محتويات الكورس في ملف PDF يشمل الدروس، الأكواد، والمشاريع العملية لتتمكن من المراجعة والتطبيق
+        خارج المنصة.</p>
+      <a href="https://noor-book.com/k7mhqp" target="_blank">
+        <img src="images/html_css_pdf.jpeg" alt="تحميل PDF" style="width:100px; height:auto; cursor:pointer;">
+      </a>
+    </section>
+
+    <section id="videos" class="video">
+      <h2>فيديوهات الكورس</h2>
+      <!-- مشغل الفيديو الرئيسي -->
+      <div class="video-player"
+        style="background:url('images/Morphing.gif') center/cover no-repeat; height:500px; border-radius:10px;">
+        <iframe id="mainVideo" src="" frameborder="0" allowfullscreen
+          style="width:100%; height:100%; display:none;"></iframe>
+      </div>
+
+
+      <!-- قائمة الفيديوهات -->
+      <div class="video-list">
+        <div class="video-item" data-video="https://www.youtube.com/embed/UB1O30fR-EE">
+          <img src="https://img.youtube.com/vi/UB1O30fR-EE/0.jpg" alt="HTML Intro">
+          <span>مقدمة عن HTML</span>
+        </div>
+        <div class="video-item" data-video="https://www.youtube.com/embed/pQN-pnXPaVg">
+          <img src="https://img.youtube.com/vi/pQN-pnXPaVg/0.jpg" alt="CSS Basics">
+          <span>أساسيات CSS</span>
+        </div>
+        <div class="video-item" data-video="https://www.youtube.com/embed/1Rs2ND1ryYc">
+          <img src="https://img.youtube.com/vi/1Rs2ND1ryYc/0.jpg" alt="Responsive Design">
+          <span>تصميم متجاوب Responsive</span>
+        </div>
+      </div>
+    </section>
+
+    </section>
+
+
+
+    <section id="reviews" class="reviews">
+      <h2>تقييمات الكورس</h2>
+    </section>
+
+    <!-- slide 1 -->
+    <div class="testimonial">
+      <div class="top-section">
+        <div class="image">
+          <img src="images/boy1.jpeg">
+        </div>
+        <div class="info">
+          <h3>حسن علي</h3>
+          <p class="position">مصمم ويب</p>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #333;">5.0</span>
+          </div>
+          <div class="quote-icon1">
+            <i class="fas fa-quote-right"></i>
+          </div>
+          <p class="bottom-text">
+            تعلمت كيفية تصميم مواقع احترافية باستخدام HTML و CSS بطريقة عملية وسهلة.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- slide 2 -->
+    <div class="testimonial">
+      <div class="top-section">
+        <div class="image">
+          <img src="images/user2.png">
+        </div>
+        <div class="info">
+          <h3>سارة محمد</h3>
+          <p class="position">مطور واجهات Front-End</p>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #333;">5.0</span>
+          </div>
+          <div class="quote-icon1">
+            <i class="fas fa-quote-right"></i>
+          </div>
+          <p class="bottom-text">
+            استفدت كثيرًا من الكورس في تعلم تصميم صفحات ويب جذابة ومتجاوبة لجميع الأجهزة.
+          </p>
+        
+</body>
+
+</html>
